@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extra Cafe - Login</title>
+    <!-- Link to the CSS file -->
+    <style>
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            /* Light background color */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            /* Full viewport height */
+        }
+
+        /* Login Container */
+        .login-container {
+            background-color: #fff;
+            /* White background for the login box */
+            padding: 30px;
+            border-radius: 10px;
+            /* Rounded corners */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            /* Subtle shadow */
+            width: 300px;
+            /* Fixed width */
+            text-align: center;
+            /* Center text */
+        }
+
+        /* Heading Style */
+        h1 {
+            color: #d32f2f;
+            /* Zomato Red */
+            margin-bottom: 20px;
+            /* Spacing below the heading */
+        }
+
+        /* Input Group Styles */
+        .input-group {
+            margin-bottom: 15px;
+            /* Space between input groups */
+            text-align: left;
+            /* Left align labels */
+        }
+
+        label {
+            font-weight: bold;
+            /* Bold labels */
+            display: block;
+            /* Make labels block elements */
+            margin-bottom: 5px;
+            /* Space between label and input */
+        }
+
+        input {
+            width: 100%;
+            /* Full width inputs */
+            padding: 10px;
+            /* Padding inside inputs */
+            border: 1px solid #ccc;
+            /* Light border */
+            border-radius: 5px;
+            /* Rounded corners */
+        }
+
+        /* Button Style */
+        .login-button {
+            background-color: #d32f2f;
+            /* Zomato Red */
+            color: #fff;
+            /* White text */
+            border: none;
+            /* No border */
+            padding: 10px;
+            border-radius: 5px;
+            /* Rounded corners */
+            cursor: pointer;
+            /* Pointer cursor */
+            width: 100%;
+            /* Full width */
+            font-weight: bold;
+            /* Bold button text */
+        }
+
+        .login-button:hover {
+            background-color: #b71c1c;
+            /* Darker red on hover */
+        }
+
+        /* Signup Link Style */
+        .signup-link {
+            margin-top: 10px;
+            /* Space above the link */
+        }
+
+        .signup-link a {
+            color: #d32f2f;
+            /* Zomato Red for the link */
+            text-decoration: none;
+            /* No underline */
+        }
+
+        .signup-link a:hover {
+            text-decoration: underline;
+            /* Underline on hover */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-container">
+        <h1>Login to Extra Cafe</h1>
+        <form action="#" method="POST">
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit" class="login-button">Login</button>
+            <p class="signup-link">Don't have an account? <a href="#">Sign up</a></p>
+        </form>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extra Cafe - Sign Up</title>
+    <!-- Link to the CSS file -->
+     <style>
+        /* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9; /* Light background color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Full viewport height */
+}
+
+/* Signup Container */
+.signup-container {
+    background-color: #fff; /* White background for the signup box */
+    padding: 30px;
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    width: 300px; /* Fixed width */
+    text-align: center; /* Center text */
+}
+
+/* Heading Style */
+h1 {
+    color: #d32f2f; /* Zomato Red */
+    margin-bottom: 20px; /* Spacing below the heading */
+}
+
+/* Input Group Styles */
+.input-group {
+    margin-bottom: 15px; /* Space between input groups */
+    text-align: left; /* Left align labels */
+}
+
+label {
+    font-weight: bold; /* Bold labels */
+    display: block; /* Make labels block elements */
+    margin-bottom: 5px; /* Space between label and input */
+}
+
+input {
+    width: 100%; /* Full width inputs */
+    padding: 10px; /* Padding inside inputs */
+    border: 1px solid #ccc; /* Light border */
+    border-radius: 5px; /* Rounded corners */
+}
+
+/* Checkbox Group Styles */
+.checkbox-group {
+    text-align: left; /* Align checkbox text to the left */
+    margin-bottom: 15px; /* Space below the checkbox */
+}
+
+/* Button Style */
+.signup-button {
+    background-color: #d32f2f; /* Zomato Red */
+    color: #fff; /* White text */
+    border: none; /* No border */
+    padding: 10px;
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor */
+    width: 100%; /* Full width */
+    font-weight: bold; /* Bold button text */
+}
+
+.signup-button:hover {
+    background-color: #b71c1c; /* Darker red on hover */
+}
+
+/* Signup Link Style */
+.login-link {
+    margin-top: 10px; /* Space above the link */
+}
+
+.login-link a {
+    color: #d32f2f; /* Zomato Red for the link */
+    text-decoration: none; /* No underline */
+}
+
+.login-link a:hover {
+    text-decoration: underline; /* Underline on hover */
+}
+
+/* Modal Styles */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0, 0, 0, 0.5); /* Black w/ opacity */
+}
+
+.modal-content {
+    background-color: #fff; /* White background for modal */
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px; /* Padding inside modal */
+    border: 1px solid #888; /* Border for modal */
+    width: 80%; /* Width of modal */
+    max-width: 500px; /* Max width of modal */
+    border-radius: 10px; /* Rounded corners */
+}
+
+.close {
+    color: #aaa; /* Grey color for close button */
+    float: right; /* Float to the right */
+    font-size: 28px; /* Font size for close button */
+    font-weight: bold; /* Bold text */
+}
+
+.close:hover,
+.close:focus {
+    color: black; /* Change color on hover */
+    text-decoration: none; /* No underline */
+    cursor: pointer; /* Pointer cursor */
+}
+
+     </style>
+</head>
+
+<body>
+    <div class="signup-container">
+        <h1>Create an Account</h1>
+        <form action="#" method="POST">
+            <div class="input-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="input-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div class="input-group">
+                <label for="confirm-password">Confirm Password</label>
+                <input type="password" id="confirm-password" name="confirm-password" required>
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the <a href="#terms-modal" id="terms-link">Terms and Conditions</a></label>
+            </div>
+            <button type="submit" class="signup-button">Sign Up</button>
+            <p class="login-link">Already have an account? <a href="#">Login</a></p>
+        </form>
+
+        <div id="terms-modal" class="modal">
+            <div class="modal-content">
+                <span class="close">&times;</span>
+                <h2>Terms and Conditions</h2>
+                <p>
+                    By creating an account on Extra Cafe, you agree to the following terms and conditions:
+                </p>
+                <ul>
+                    <li>You must be at least 18 years of age.</li>
+                    <li>You agree to provide accurate and up-to-date information.</li>
+                    <li>You are responsible for maintaining the confidentiality of your account credentials.</li>
+                    <li>Extra Cafe reserves the right to suspend or terminate accounts for any violation of these terms.</li>
+                    <li>All user-generated content must comply with our community guidelines.</li>
+                </ul>
+                <p>For more details, please visit our website.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Modal functionality for terms and conditions
+        const termsLink = document.getElementById('terms-link');
+        const modal = document.getElementById('terms-modal');
+        const closeModal = document.getElementsByClassName('close')[0];
+
+        termsLink.onclick = function() {
+            modal.style.display = 'block';
+        }
+
+        closeModal.onclick = function() {
+            modal.style.display = 'none';
+        }
+
+        window.onclick = function(event) {
+            if (event.target === modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+
+</html>
+
